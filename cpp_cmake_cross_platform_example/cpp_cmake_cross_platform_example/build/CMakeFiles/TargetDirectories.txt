@@ -1,0 +1,3 @@
+C:/Users/MSI/Desktop/cprojectscpp/cpp_cmake_cross_platform_example/cpp_cmake_cross_platform_example/build/CMakeFiles/app.dir
+C:/Users/MSI/Desktop/cprojectscpp/cpp_cmake_cross_platform_example/cpp_cmake_cross_platform_example/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/MSI/Desktop/cprojectscpp/cpp_cmake_cross_platform_example/cpp_cmake_cross_platform_example/build/CMakeFiles/ZERO_CHECK.dir

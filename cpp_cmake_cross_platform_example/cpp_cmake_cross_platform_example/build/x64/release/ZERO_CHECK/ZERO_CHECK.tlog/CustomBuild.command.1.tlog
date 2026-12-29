@@ -1,0 +1,10 @@
+^C:\USERS\MSI\DESKTOP\CPROJECTSCPP\CPP_CMAKE_CROSS_PLATFORM_EXAMPLE\CPP_CMAKE_CROSS_PLATFORM_EXAMPLE\BUILD\CMAKEFILES\B51278227577540072201582EDC0FD79\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/MSI/Desktop/cprojectscpp/cpp_cmake_cross_platform_example/cpp_cmake_cross_platform_example -BC:/Users/MSI/Desktop/cprojectscpp/cpp_cmake_cross_platform_example/cpp_cmake_cross_platform_example/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/MSI/Desktop/cprojectscpp/cpp_cmake_cross_platform_example/cpp_cmake_cross_platform_example/build/CrossPlatformDemo.slnx
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

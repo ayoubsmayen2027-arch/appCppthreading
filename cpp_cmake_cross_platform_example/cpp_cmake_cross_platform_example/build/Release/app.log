@@ -1,0 +1,147 @@
+2026-11-14 10:18:15 [INFO] Application started
+2026-11-14 10:18:15 [INFO] Running command: cmd /C echo Hello from Windows
+2026-11-14 10:18:15 [DEBUG] Command finished, status=0
+2026-11-14 10:18:15 [INFO] Command output:
+Hello from Windows
+
+2026-11-14 10:18:15 [INFO] Application finished
+2026-11-14 15:12:57 [INFO] Application started
+2026-11-14 15:12:57 [INFO] Running command: ð9U…ö
+2026-11-14 15:12:57 [DEBUG] Command finished, status=1
+2026-11-14 15:12:57 [INFO] Command output:
+
+2026-11-14 15:12:57 [INFO] Application finished
+2026-11-14 15:14:03 [INFO] Application started
+2026-11-14 15:14:03 [INFO] Running command: LoggerApp.exe   ayoub smayen  85 98
+2026-11-14 15:14:07 [DEBUG] Command finished, status=1
+2026-11-14 15:14:07 [INFO] Command output:
+5
+app.txt
+2
+Hello World!
+ v_disase 0 v_daise 400
+
+2026-11-14 15:14:07 [INFO] Application finished
+2026-11-14 15:17:32 [INFO] Application started
+2026-11-14 15:17:32 [INFO] Running command: c++  good strong  100 20
+2026-11-14 15:17:33 [DEBUG] Command finished, status=1
+2026-11-14 15:17:33 [INFO] Command output:
+
+2026-11-14 15:17:33 [INFO] Application finished
+2026-11-14 15:18:23 [INFO] Application started
+2026-11-14 15:18:23 [INFO] Running command: LoggerApp.exe  c++  good strong  100 20
+2026-11-14 15:18:27 [DEBUG] Command finished, status=1
+2026-11-14 15:18:27 [INFO] Command output:
+6
+app.txt
+2
+Hello World!
+ v_disase 0 v_daise 400
+
+2026-11-14 15:18:27 [INFO] Application finished
+2026-11-14 15:19:06 [INFO] Application started
+2026-11-14 15:19:06 [INFO] Running command: LoggerApp.exe  c++  good strong  100 20
+2026-11-14 15:19:11 [DEBUG] Command finished, status=1
+2026-11-14 15:19:11 [INFO] Command output:
+6
+app.txt
+3
+Hello World!
+ v_disase 0 v_daise 400
+
+2026-11-14 15:19:11 [INFO] Application finished
+2026-11-14 15:20:12 [INFO] Application started
+2026-11-14 15:20:12 [INFO] Running command: LoggerApp.exe  'c++  good strong ' 100 20
+2026-11-14 15:20:16 [DEBUG] Command finished, status=1
+2026-11-14 15:20:16 [INFO] Command output:
+7
+app.txt
+2
+Hello World!
+ v_disase 0 v_daise 400
+
+2026-11-14 15:20:16 [INFO] Application finished
+2026-11-14 15:21:18 [INFO] Application started
+2026-11-14 15:21:18 [INFO] Running command: LoggerApp.exe  'c++  good strong ' 100 20
+2026-11-14 15:21:23 [DEBUG] Command finished, status=1
+2026-11-14 15:21:23 [INFO] Command output:
+7
+app.txt
+3
+Hello World!
+ v_disase 0 v_daise 400
+
+2026-11-14 15:21:23 [INFO] Application finished
+2026-11-14 15:23:37 [INFO] Application started
+2026-11-14 15:23:37 [INFO] Running command: c++  good strong 10020
+2026-11-14 15:23:37 [DEBUG] Command finished, status=1
+2026-11-14 15:23:37 [INFO] Command output:
+
+2026-11-14 15:23:37 [INFO] Application finished
+2026-11-14 15:24:12 [INFO] Application started
+2026-11-14 15:24:12 [INFO] Running command: LoggerApp.exe c++  good strong 10020
+2026-11-14 15:24:16 [DEBUG] Command finished, status=1
+2026-11-14 15:24:16 [INFO] Command output:
+5
+app.txt
+2
+Hello World!
+ v_disase 0 v_daise 400
+
+2026-11-14 15:24:16 [INFO] Application finished
+2026-11-14 15:26:01 [INFO] Application started
+2026-11-14 15:26:01 [INFO] Running command: LoggerApp.exe c++  good strong 10020
+2026-11-14 15:26:05 [DEBUG] Command finished, status=1
+2026-11-14 15:26:05 [INFO] Command output:
+5
+app.txt
+2
+Hello World!
+ v_disase 0 v_daise 400
+
+2026-11-14 15:26:05 [INFO] Application finished
+2026-11-14 15:26:47 [INFO] Application started
+2026-11-14 15:26:47 [INFO] Running command: LoggerApp.exe c++  good strong   100 20
+2026-11-14 15:26:51 [DEBUG] Command finished, status=1
+2026-11-14 15:26:51 [INFO] Command output:
+6
+app.txt
+2
+Hello World!
+ v_disase 0 v_daise 400
+
+2026-11-14 15:26:51 [INFO] Application finished
+2026-11-14 15:27:48 [INFO] Application started
+2026-11-14 15:27:48 [INFO] Running command: LoggerApp.exe c++  good strong   100 20
+2026-11-14 15:27:53 [DEBUG] Command finished, status=1
+2026-11-14 15:27:53 [INFO] Command output:
+6
+app.txt
+3
+Hello World!
+ v_disase 0 v_daise 400
+
+2026-11-14 15:27:53 [INFO] Application finished
+2026-11-14 15:28:13 [INFO] Application started
+2026-11-14 15:28:13 [INFO] Running command: LoggerApp.exe c++ good strong  100 20
+2026-11-14 15:28:18 [DEBUG] Command finished, status=1
+2026-11-14 15:28:18 [INFO] Command output:
+6
+app.txt
+3
+Hello World!
+ v_disase 0 v_daise 400
+
+2026-11-14 15:28:18 [INFO] Application finished
+2026-11-14 17:45:05 [INFO] Application started
+2026-11-14 17:45:15 [INFO] Application started
+2026-11-14 17:45:15 [INFO] Running command: LoggerApp.exe "c++ is good" 100 258
+2026-11-14 17:45:19 [DEBUG] Command finished, status=1
+2026-11-14 17:45:19 [INFO] Command output:
+4
+app.txt
+2
+Hello World!
+ v_disase 10000 v_daise 400
+
+2026-11-14 17:45:19 [INFO] Application finished

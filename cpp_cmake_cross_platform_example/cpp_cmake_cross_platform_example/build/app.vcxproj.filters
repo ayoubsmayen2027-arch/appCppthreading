@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\MSI\Desktop\cprojectscpp\cpp_cmake_cross_platform_example\cpp_cmake_cross_platform_example\src\main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\MSI\Desktop\cprojectscpp\cpp_cmake_cross_platform_example\cpp_cmake_cross_platform_example\src\Logger.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\MSI\Desktop\cprojectscpp\cpp_cmake_cross_platform_example\cpp_cmake_cross_platform_example\src\Process.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\MSI\Desktop\cprojectscpp\cpp_cmake_cross_platform_example\cpp_cmake_cross_platform_example\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{85E0D278-7BD9-38CF-8B27-BE38F9ABA9D0}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

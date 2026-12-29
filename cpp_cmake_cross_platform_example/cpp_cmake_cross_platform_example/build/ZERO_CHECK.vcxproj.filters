@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\MSI\Desktop\cprojectscpp\cpp_cmake_cross_platform_example\cpp_cmake_cross_platform_example\build\CMakeFiles\b51278227577540072201582edc0fd79\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{5273DB25-BA87-35C9-8B06-1D13DBDFF645}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
